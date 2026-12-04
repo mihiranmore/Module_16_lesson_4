@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            background: #111;
+            color: white;
+            padding: 20px 8%;
+            justify-content: space-around;
+            align-items: center;
+            display: flex;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .logo:hover {
+            background: rgb(199, 130, 1);
+            color: black;
+            transform: translateY(-4px);
+        }
+
+        .nav_links{
+            display: flex;
+            justify-content: space-between;
+            gap: 100px;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        .nav_links a {
+            background: #111;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        .nav_links a:hover{
+            color: orange;
+            transform: translateY(-2px);
+            text-decoration: none;     
+        }
+
+        .button {
+            padding: 12px 20px;
+            border-radius: 6px;
+            background: white;
+            color: black;
+            text-decoration: none;
+        }
+
+        .button:hover{
+            background: mediumpurple;
+            color: white;
+            transform: translateY(-4px);
+            text-decoration: none;       
+        }
+
+        footer{
+            position: relative;
+            align-items: center;
+            text-align: center;
+            padding: 10px;
+            background-color: #111;
+            border-radius: 9px;
+            align-items: center;
+            box-sizing: content-box;
+        }
+        
+        .heading {
+            color: rgb(205, 135, 4);
+            text-shadow: 4px 4px 8px red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .p {
+            font-weight: bold;
+            font-size: 20px;
+            text-shadow: 1px 1px 3px red;
+            color: rgb(205, 135, 4);
+        }
+
+        .pa {
+            color: rgb(214, 214, 214);
+            font-size: 20px;
+            text-shadow: 2px 2px 3px black;
+            font-weight: bold;
+        }
+
+        .settings {
+            position: relative;
+        }
+
+        .settings-btn {
+         padding: 12px 18px;
+         border-radius: 6px;
+         border: none;
+         cursor: pointer;
+         transition: 0.3s;
+        }
+
+        .settings-btn:hover {
+         background: orange;
+         color: white;
+        }
+
+        #menu {
+         display: none;
+         position: absolute;
+         top: 45px;
+         right: 0;
+          background: #333;
+         width: 160px;
+         border-radius: 6px;
+         overflow: hidden;
+         z-index: 10;
+        }
+
+        #menu button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: none;
+            border: none;
+            color: white;
+            text-align: left;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        #menu button:hover {
+         background: orange;
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <nav class="navbar">
+
+        <div class="logo">CODINGAL</div>
+
+        <ul class="nav_links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Gallery</a></li>
+        </ul>
+
+        <a href="#" class="button">Contact Us</a>
+
+
+     <div class="settings">
+        <button class="settings-btn" onclick="toggle()">Settings ⌄</button>
+        <div id="menu"></div>
+            <button onclick="alert(SignIn)">SignIn</button>
+            <button onclick="alert(LogIn)">LogIn</button>
+            <button onclick="dark()">🌙 Dark</button>
+            <button onclick="light()">☀️ Light</button>
+        </div>
+     </div>
+
+    </nav>
+
+    <footer>
+
+        <h2 class="heading">Codingal</h2>
+        <p class="p">Learn. Create. Inovate</p>
+        <p class="pa">© 2026 | All Rights reserved</p>
+    </footer>
+
+    <script>
+
+        function menu() {
+            document.getElementById("menu")
+
+            if (menu.style.display == "block") {
+                menu.style.display = "none";
+            }
+            else {
+               menu.style.display = "block";
+            }
+        }
+
+        function dark() {
+            document.body.style.background = "#333333"
+            document.body.style.color = "white"
+        }
+
+        function light() {
+            document.body.style.background = "white"
+            document.body.style.color = "black"
+        }
+    </script>
+</body>
+</html>
